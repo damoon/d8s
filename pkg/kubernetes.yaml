@@ -28,7 +28,7 @@ spec:
       shareProcessNamespace: true
       containers:
         - name: nurse
-          image: ghcr.io/turbine-kreuzberg/dind-nurse:latest@sha256:3ea535a54ee43e743b0e09860c8d36810fb64ff9e2a0eaf331e0ea289b382b0b
+          image: ghcr.io/turbine-kreuzberg/dind-nurse:latest@sha256:1dd91aa8984d0dab2732a10283aab97b26549ebd121672ef156fb0c31373bab6
           imagePullPolicy: Always
           args:
             - server
